@@ -1,0 +1,31 @@
+﻿id_cliente,nombres,apellidos,email,telefono,ciudad
+1,Juan,Pérez,juan.perez@gmail.com,3107028123,Bogotá
+2,María,Gómez,maría.gomez@gmail.com,3135927021,Medellín
+3,Carlos,Rodríguez,carlos.rodriguez@gmail.com,3111701997,Cali
+4,Laura,Martínez,laura.martinez@gmail.com,3154659064,Barranquilla
+5,Andrés,López,andrés.lopez@gmail.com,3135776247,Cartagena
+6,Sofía,Hernández,sofía.hernandez@gmail.com,3114455280,Bucaramanga
+7,Daniel,Torres,daniel.torres@gmail.com,3105120898,Pereira
+8,Valentina,Ramírez,valentina.ramirez@gmail.com,3150885206,Manizales
+9,Sebastián,Castro,sebastián.castro@gmail.com,3171967819,Ibagué
+10,Camila,Moreno,camila.moreno@gmail.com,3175473140,Santa Marta
+11,Mateo,Vargas,mateo.vargas@gmail.com,3144586820,Armenia
+12,Natalia,Jiménez,natalia.jimenez@gmail.com,3145741163,Cúcuta
+13,Santiago,Rojas,santiago.rojas@gmail.com,3106966122,Villavicencio
+14,Isabella,Mendoza,isabella.mendoza@gmail.com,3121429524,Neiva
+15,Felipe,Navarro,felipe.navarro@gmail.com,3118127105,Tunja
+16,Gabriela,Suárez,gabriela.suarez@gmail.com,3145260453,Bogotá
+17,Nicolás,Ortega,nicolás.ortega@gmail.com,3175291046,Medellín
+18,Juliana,Vega,juliana.vega@gmail.com,3144801393,Cali
+19,David,Silva,david.silva@gmail.com,3194179209,Barranquilla
+20,Alejandra,Mora,alejandra.mora@gmail.com,3132905268,Cartagena
+21,Miguel,Restrepo,miguel.restrepo@gmail.com,3121981756,Bucaramanga
+22,Paula,Cárdenas,paula.cardenas@gmail.com,3100224217,Pereira
+23,Jorge,Ruiz,jorge.ruiz@gmail.com,3158555945,Manizales
+24,Diana,Pardo,diana.pardo@gmail.com,3111759284,Ibagué
+25,Luis,Sánchez,luis.sanchez@gmail.com,3180208442,Santa Marta
+26,Sara,Quintero,sara.quintero@gmail.com,3150679913,Armenia
+27,Fernando,Gutiérrez,fernando.gutierrez@gmail.com,3109378727,Cúcuta
+28,Carolina,Marín,carolina.marin@gmail.com,3100885171,Villavicencio
+29,Ricardo,Acosta,ricardo.acosta@gmail.com,3142340186,Neiva
+30,Manuela,Ospina,manuela.ospina@gmail.com,3198252645,Tunja
